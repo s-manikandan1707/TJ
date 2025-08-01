@@ -1,0 +1,25 @@
+*{
+    background: #000;;
+}
+.mani{
+    margin-left: 100px;
+    margin-top: 75px;
+}
+img{
+    border-color: black;
+    border-style:double;
+    border-width: 10px;
+    border-radius: 50px;
+}
+h2,h3,form{
+    display: inline-block;
+    color: aliceblue;
+}
+form{
+    position: absolute;
+    top: 70px;
+    left: 450px;
+}
+h3{
+    padding-left: 20px;
+}

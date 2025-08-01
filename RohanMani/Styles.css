@@ -1,0 +1,113 @@
+*{
+    margin: 0%;
+    background: #000;
+}
+h1{
+    background:rgb(37, 37, 90);
+    color: goldenrod;
+}
+.header{
+    background-color: rgb(37, 37, 90);
+    color: goldenrod;
+    padding: 20px;
+    margin: 5px;
+    margin-top: 15px;
+    height: 50px;
+    width: 96.7%;
+    text-align: center;
+    display: inline-block;
+    border-radius: 10px;
+}
+.left{
+    height: 600px;
+    width: 500px;
+    border: 2px double white;
+    margin-left: 5px;
+    margin-top: 10px;
+    background-color: rgb(37, 37, 90);
+    display: inline-block;
+    position: relative;
+    border-radius: 20px;
+}
+.mani{
+    height: 100px;
+    width: 450px;
+    border: 4px double white;
+    margin: 20px;
+    padding: 2px;
+    padding-left: 0%;
+    background: #000;
+    border-radius: 10px;
+}
+li,ul,h3{
+    display: inline-block;
+    padding: 2px;
+    padding-left: 10px;
+}
+td{
+    padding-left: 50px;
+}
+table{
+    padding-top:10px;
+}
+.rohan{
+    height: 100px;
+    width: 450px;
+    border: 4px double white;
+    margin: 20px;
+    padding: 2px;
+    padding-left: 0%;
+    background: #000;
+    color: aliceblue;
+    border-radius: 10px;
+}
+.rama{
+    height: 100px;
+    width: 450px;
+    border: 4px double white;
+    margin: 20px;
+    padding: 2px;
+    padding-left: 0%;
+    background: #000;
+    color: aliceblue;
+    border-radius: 10px;
+}
+.hari{
+    height: 100px;
+    width: 450px;
+    border: 4px double white;
+    margin: 20px;
+    padding: 2px;
+    padding-left: 0%;
+    background: #000;
+    color: aliceblue;
+    border-radius: 10px;
+}
+.right{
+    height: 600px;
+    width: 1000px;
+    border: 2px double white;
+    margin-left: 5px;
+    margin: top 0%;;
+    background-color: rgb(37, 37, 90);
+    display: inline-block;
+    position: absolute;
+    top: 120px;
+    border-radius: 20px;
+}
+a:visited{
+    color: aliceblue
+}
+a{
+    color: aliceblue
+}
+iframe{
+    background: #000;
+    width:900px;
+    height: 500px;
+    margin: 50px;
+    border-radius: 10px;
+}
+a:link{
+    text-decoration: none;
+}
